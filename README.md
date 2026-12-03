@@ -1,116 +1,195 @@
 # CP352005 Computer Networks 🌐
-### Template Repository สำหรับส่งงานและรายงานผลการเรียนรู้
 
-> **คำชี้แจง:** Repository นี้เป็น **Template ตัวอย่าง** สำหรับนักศึกษารายวิชา **CP352005** ใช้เป็นแนวทางในการจัดโครงสร้างโฟลเดอร์ บันทึกประวัติการทำงาน และส่งงาน (Assignments, Labs และ Certificates) ผ่าน GitHub
+Repository สำหรับจัดเก็บงานที่ได้รับมอบหมาย งานปฏิบัติการ และหลักฐานการเรียนรู้ในรายวิชา CP352005 Computer Networks
 
----
+## 👤 Student Information
 
-## 👤 ข้อมูลนักศึกษา (Student Information)
-> *ให้นักศึกษาแก้ไขข้อมูลส่วนนี้ให้เป็นข้อมูลจริงของตนเอง*
-
-- **ชื่อ - นามสกุล:** นาย/นางสาว ตัวอย่าง นามสมมุติ
-- **รหัสนักศึกษา:** 68XXXXXXX-X
-- **กลุ่มเรียน (Section):** Section X
-- **อีเมลมหาวิทยาลัย:** example-name@kkumail.com
-
+| รายการ | ข้อมูล |
+|---|---|
+| ชื่อ - นามสกุล | นายจักรกฤษณ์ แสนตา |
+| รหัสนักศึกษา | 683380067-3 |
+| กลุ่มเรียน (Section) | Section 1 |
+| อีเมลมหาวิทยาลัย | chakkit.s@kkumail.com |
 
 ---
 
-## 📂 โครงสร้าง Repository (Directory Structure)
-
-การจัดวางไฟล์และโฟลเดอร์ใน Repository ควรจัดหมวดหมู่ให้ชัดเจนและเป็นระเบียบ ดังนี้:
+## 📂 Repository Structure
 
 ```text
-CP352005_68XXXXXXX-X/
-├── ASSIGNMENTS/                   # โฟลเดอร์เก็บงานการบ้าน / งานที่ได้รับมอบหมาย
-│   ├── ASS01/                    # งานการบ้านชุดที่ 1
+CP352005_683380067-3/
+├── ASSIGNMENTS/
+│   ├── ASS01/
 │   │   └── .gitkeep
-│   └── ASS02/                    # งานการบ้านชุดที่ 2 (ตัวอย่าง)
-│       ├── CP352005_ASS02.pdf    # รายงานหรือเอกสารประกอบ (.pdf)
-│       └── Week1_Sample1.pkt     # ไฟล์จำลองระบบเครือข่าย Cisco Packet Tracer (.pkt)
-├── LABORATORY/                    # โฟลเดอร์เก็บงานปฏิบัติการในห้องเรียน (Lab)
-│   ├── LAB01/                    # ปฏิบัติการที่ 1
-│   └── LAB02/                    # ปฏิบัติการที่ 2
-├── CERTIFICATE/                   # โฟลเดอร์เก็บใบประกาศนียบัตร / หลักสูตรอบรม
+│   ├── ASS02/
+│   │   ├── CP352005_ASS02.pdf
+│   │   └── Week1_Sample1.pkt
+│   └── ASS03/
+│       └── .gitkeep
+├── LABORATORY/
+│   ├── LAB01/
+│   │   └── .gitkeep
+│   └── LAB02/
+│       └── .gitkeep
+├── CERTIFICATE/
 │   └── CCNA_Enterprise_Networking_Security_and_Automation.pdf
-├── .gitignore                     # ไฟล์กำหนดสิ่งที่ไม่ต้องการให้อัปโหลดขึ้น Git
-└── README.md                      # ไฟล์สรุปข้อมูลนักศึกษาและตารางติดตามการส่งงาน
+├── .gitignore
+└── README.md
 ```
 
-### รายละเอียดแต่ละโฟลเดอร์
-1. **`ASSIGNMENTS/`**: ใช้สำหรับรวบรวมงานการบ้านหรืองานมอบหมายเดี่ยว/กลุ่ม โดยแบ่งโฟลเดอร์ย่อยตามชื่องาน เช่น `ASS01/`, `ASS02/` ภายในประกอบด้วยไฟล์รายงาน PDF, ไฟล์ Cisco Packet Tracer (`.pkt`), หรือโค้ดที่เกี่ยวข้อง
-2. **`LABORATORY/`**: ใช้สำหรับเก็บผลการทดลองหรือปฏิบัติการประจำสัปดาห์ เช่น `LAB01/`, `LAB02/`
-3. **`CERTIFICATE/`**: ใช้สำหรับจัดเก็บไฟล์หลักฐานใบประกาศนียบัตร เช่น Cisco Networking Academy (CCNA), คอร์สออนไลน์ หรือกิจกรรมที่กำหนดในรายวิชา
+> หมายเหตุ: โครงสร้างข้างต้นเป็นตัวอย่างสำหรับจัดระเบียบ Repository สามารถเพิ่มหรือลบไฟล์และโฟลเดอร์ให้ตรงกับงานที่ได้รับมอบหมายจริงได้
+
+### Directory Description
+
+| Directory | Description |
+|---|---|
+| `ASSIGNMENTS/` | จัดเก็บงานการบ้านและงานที่ได้รับมอบหมาย |
+| `LABORATORY/` | จัดเก็บไฟล์งานปฏิบัติการและผลการทดลอง |
+| `CERTIFICATE/` | จัดเก็บใบประกาศนียบัตรและหลักฐานการผ่านหลักสูตร |
+| `.gitignore` | กำหนดไฟล์และโฟลเดอร์ที่ไม่ต้องการให้ Git ติดตาม |
+| `README.md` | แสดงข้อมูลนักศึกษา โครงสร้าง Repository และสถานะการส่งงาน |
+
+ภายใน `ASSIGNMENTS/` และ `LABORATORY/` ให้แยกโฟลเดอร์ตามรหัสงาน เช่น `ASS01/`, `ASS02/`, `LAB01/` เพื่อให้สามารถค้นหาและตรวจสอบไฟล์ได้สะดวก
+
+ไฟล์ `.gitkeep` ใช้สำหรับเก็บโฟลเดอร์ที่ยังไม่มีไฟล์งาน เนื่องจาก Git ไม่ติดตามโฟลเดอร์ว่างโดยตรง
 
 ---
 
-## 📋 ตารางติดตามการส่งงาน (Submission Tracking)
+## 📋 Submission Tracking
 
-### 1. การบ้าน (Assignments)
-| รหัสงาน | หัวข้องาน | ไฟล์ที่ส่ง | สถานะ | ลิงก์ตรวจงาน |
-| :---: | :--- | :---: | :---: | :---: |
-| **ASS01** | Assignment 1: Introduction to Network Topology | PDF / PKT | 🟢 Completed | [ดูงานในโฟลเดอร์](ASSIGNMENTS/ASS01/) |
-| **ASS02** | Assignment 2: Subnetting & Router Configuration | PDF, PKT | 🟢 Completed | [ดูงานในโฟลเดอร์](ASSIGNMENTS/ASS02/) |
-| **ASS03** | Assignment 3: Switching & VLANs | - | ⚪ Not Started | - |
+ตารางด้านล่างใช้สำหรับติดตามความคืบหน้าและสถานะการส่งงาน โดยควรปรับปรุงข้อมูลให้ตรงกับการดำเนินงานจริง
 
-### 2. งานปฏิบัติการ (Laboratory)
-| รหัสแลป | หัวข้อปฏิบัติการ | ไฟล์ที่ส่ง | สถานะ | ลิงก์ตรวจงาน |
-| :---: | :--- | :---: | :---: | :---: |
-| **LAB01** | Lab 1: Basic Packet Tracer & Cable Types | - | 🟡 In Progress | [ดูงานในโฟลเดอร์](LABORATORY/) |
-| **LAB02** | Lab 2: IP Addressing & Configuration | - | ⚪ Not Started | [ดูงานในโฟลเดอร์](LABORATORY/) |
+### 1. Assignments
 
-### 3. ใบประกาศนียบัตร (Certificates)
-| ลำดับ | รายชื่อหลักสูตร / สถาบัน | สถาบันผู้ออกบัตร | สถานะ | เอกสารอ้างอิง |
-| :---: | :--- | :---: | :---: | :---: |
-| 1 | CCNA: Enterprise Networking, Security, and Automation | Cisco Networking Academy | 🟢 Completed | [ดูใบประกาศ](CERTIFICATE/) |
+| Assignment | Topic | Required Files | Status | Repository Link |
+|---|---|---|---|---|
+| ASS01 | Introduction to Network Topology | PDF / PKT | 🟢 Completed | [View ASS01](ASSIGNMENTS/ASS01/) |
+| ASS02 | Subnetting & Router Configuration | PDF / PKT | 🟢 Completed | [View ASS02](ASSIGNMENTS/ASS02/) |
+| ASS03 | Switching & VLANs | PDF / PKT | ⚪ Not Started | [View ASS03](ASSIGNMENTS/ASS03/) |
 
-*หมายเหตุสถานะ: 🟢 Completed (ส่งแล้ว) | 🟡 In Progress / Pending (กำลังดำเนินการ) | ⚪ Not Started (ยังไม่เริ่ม)*
+### 2. Laboratory
+
+| Laboratory | Topic | Required Files | Status | Repository Link |
+|---|---|---|---|---|
+| LAB01 | Basic Packet Tracer & Cable Types | PKT / Report | 🟡 In Progress | [View LAB01](LABORATORY/LAB01/) |
+| LAB02 | IP Addressing & Configuration | PKT / Report | ⚪ Not Started | [View LAB02](LABORATORY/LAB02/) |
+
+### 3. Certificates
+
+| No. | Course / Certificate | Issuing Institution | Status | Document |
+|---|---|---|---|---|
+| 1 | CCNA: Enterprise Networking, Security, and Automation | Cisco Networking Academy | 🟢 Completed | [View Certificate](CERTIFICATE/) |
+
+### Status Legend
+
+- 🟢 **Completed:** ดำเนินการและส่งงานเรียบร้อยแล้ว
+- 🟡 **In Progress:** อยู่ระหว่างดำเนินการ
+- ⚪ **Not Started:** ยังไม่ได้เริ่มดำเนินการ
+
+> สถานะในตารางเป็นข้อมูลตัวอย่างจาก Template เดิม ควรตรวจสอบและแก้ไขให้ตรงกับสถานะจริงก่อนเผยแพร่ Repository
 
 ---
 
-## 🚀 แนวทางและข้อกำหนดสำหรับนักศึกษา (Guidelines for Students)
+## 🚀 Guidelines for Students
 
-### 1. การสร้างและตั้งชื่อ Repository
-- ตั้งชื่อ Repository ตามรูปแบบที่รายวิชากำหนด: **`CP352005_<รหัสนักศึกษา>`**  
-  *ตัวอย่าง: `CP352005_683380999-9`*
-- ตั้งค่าการเข้าถึง (Repository Visibility) เป็น **`Public`** (เพื่อให้ผู้สอนและ TA เข้าตรวจงานได้)
+### 1. Repository Naming
 
-### 2. กฎการตั้งชื่อไฟล์และจัดระเบียบ
-- ห้ามใช้อักขระพิเศษหรือภาษาไทยในชื่อไฟล์และโฟลเดอร์ เช่น หลีกเลี่ยง `งาน1.pkt`, `งานใหม่(1).pdf`
-- แนะนำให้ใช้ตัวอักษรภาษาอังกฤษ ตัวเลข และเครื่องหมายขีดกลาง (`-`) หรือขีดล่าง (`_`) เท่านั้น
-  * ตัวอย่างที่ดี: `CP352005_ASS02_Report.pdf`, `Topology_Lab02.pkt`
+ตั้งชื่อ Repository ตามรูปแบบที่รายวิชากำหนด
 
-### 3. คำสั่ง Git พื้นฐานสำหรับการส่งงาน
+```text
+CP352005_<Student-ID>
+```
+
+ตัวอย่าง:
+
+```text
+CP352005_683380067-3
+```
+
+กำหนด Repository Visibility เป็น `Public` เฉพาะเมื่อเป็นไปตามข้อกำหนดของรายวิชาและไม่มีข้อมูลส่วนบุคคลหรือข้อมูลที่ไม่ควรเผยแพร่
+
+### 2. File and Directory Naming
+
+ควรตั้งชื่อไฟล์และโฟลเดอร์ด้วยภาษาอังกฤษ ตัวเลข และเครื่องหมายขีดกลาง (`-`) หรือขีดล่าง (`_`) เพื่อให้ง่ายต่อการจัดการและใช้งานร่วมกับ Git
+
+ตัวอย่างชื่อไฟล์ที่แนะนำ:
+
+```text
+CP352005_ASS02_Report.pdf
+CP352005_ASS02_Topology.pkt
+CP352005_LAB01_Report.pdf
+```
+
+หลีกเลี่ยงการใช้ชื่อไฟล์ที่ไม่สื่อความหมาย เช่น:
+
+```text
+งาน1.pkt
+งานใหม่(1).pdf
+final_final_v2.pdf
+```
+
+### 3. Basic Git Commands
+
+#### Clone Repository
+
+ดาวน์โหลด Repository ของตนเองลงในเครื่อง
 
 ```bash
-# 1. Clone repository ของตนเองลงมาที่เครื่อง
 git clone https://github.com/<your-username>/CP352005_<your-student-id>.git
+```
+
+เข้าสู่โฟลเดอร์ Repository
+
+```bash
 cd CP352005_<your-student-id>
+```
 
-# 2. นำไฟล์งานไปวางในโฟลเดอร์ที่ถูกต้อง เช่น ASSIGNMENTS/ASS01/
+#### Add and Commit Files
 
-# 3. ตรวจสอบสถานะการเปลี่ยนแปลง
+นำไฟล์งานไปวางในโฟลเดอร์ที่ถูกต้อง จากนั้นตรวจสอบสถานะ
+
+```bash
 git status
+```
 
-# 4. เพิ่มไฟล์เข้า staging area
+เพิ่มไฟล์เข้าสู่ Staging Area
+
+```bash
 git add .
+```
 
-# 5. Commit พร้อมระบุข้อความอธิบายการส่งงานที่ชัดเจน
-git commit -m "Submit Assignment 02: Report and Packet Tracer file"
+บันทึกการเปลี่ยนแปลง
 
-# 6. Push งานขึ้นสู่ GitHub
+```bash
+git commit -m "Submit Assignment 02"
+```
+
+#### Push to GitHub
+
+อัปโหลดงานไปยัง GitHub
+
+```bash
 git push origin main
 ```
 
-### 4. ข้อพึงระวังและจริยธรรมทางวิชาการ (Academic Integrity)
-- **กำหนดส่ง (Deadline):** ระบบจะยึดเวลาตาม **Timestamp ของ Git Commit สุดท้าย** บน GitHub ก่อนเวลาสิ้นสุดการส่งงาน
-- **ความซื่อสัตย์:** งานทุกชิ้นต้องเป็นผลงานของตนเอง ห้ามคัดลอกไฟล์ Packet Tracer (`.pkt`) หรือรายงานของผู้อื่น การทุจริตจะมีผลต่อคะแนนความประพฤติและคะแนนรายวิชาตามเกณฑ์ของมหาวิทยาลัย
+> หาก Repository ใช้ Branch อื่น ให้เปลี่ยน `main` เป็นชื่อ Branch ที่ใช้งานจริง
+
+### 4. Academic Integrity
+
+- งานทุกชิ้นต้องเป็นผลงานของตนเองหรือเป็นไปตามข้อกำหนดของงานกลุ่ม
+- ห้ามคัดลอกไฟล์ Packet Tracer (`.pkt`) รายงาน หรือผลงานของผู้อื่นโดยไม่ได้รับอนุญาต
+- ควรตรวจสอบความถูกต้องของไฟล์และข้อมูลก่อนส่งงาน
+- กำหนดส่งและเกณฑ์การตรวจสอบให้ยึดตามประกาศของผู้สอนเป็นหลัก
+
+**Deadline:** ควรตรวจสอบเวลาส่งงานจากประกาศรายวิชาโดยตรง ไม่ควรใช้ Timestamp ของ Git Commit เป็นเกณฑ์ตัดสินเพียงอย่างเดียว เว้นแต่ผู้สอนกำหนดไว้ชัดเจน
 
 ---
 
-## 📞 ช่องทางการติดต่อ (Contact & Support)
+## 📞 Contact & Support
 
-หากพบปัญหาในการส่งงานหรือมีข้อสงสัยเกี่ยวกับโจทย์ สามารถติดต่ออาจารย์ผู้สอนหรือผู้ช่วยสอน (TA) ได้ผ่านช่องทางดังนี้:
-- **ผู้ช่วยสอน (TA):** พี่ TA ประจำรายวิชา CP352005
-- **ห้องเรียน / กลุ่มติดต่อ:** MS Teams / Google Classroom ประจำรายวิชา.
-- **วิทยาลัยการคอมพิวเตอร์ มหาวิทยาลัยขอนแก่น (College of Computing, Khon Kaen University)**
+หากพบปัญหาในการส่งงานหรือมีข้อสงสัยเกี่ยวกับเนื้อหารายวิชา สามารถติดต่อผ่านช่องทางดังต่อไปนี้
+
+- **Teaching Assistant (TA):** TA ประจำรายวิชา CP352005
+- **Course Communication:** MS Teams / Google Classroom ประจำรายวิชา
+- **Institution:** College of Computing, Khon Kaen University
+
+---

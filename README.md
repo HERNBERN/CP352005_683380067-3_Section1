@@ -64,7 +64,7 @@ CP352005_683380067-3/
 
 | Assignment | Topic | Required Files | Status | Repository Link |
 |---|---|---|---|---|
-| ASS01 | Introduction to Network Topology | PDF / PKT | 🟢 Completed | [View ASS01](ASSIGNMENTS/ASS01/W01-ASS01  Personal Essay.pdf) |
+| ASS01 | Introduction to Network Topology | PDF / PKT | 🟢 Completed | [View ASS01](ASSIGNMENTS/ASS01/) |
 | ASS02 | Subnetting & Router Configuration | PDF / PKT | 🟢 Completed | [View ASS02](ASSIGNMENTS/ASS02/) |
 | ASS03 | Switching & VLANs | PDF / PKT | ⚪ Not Started | [View ASS03](ASSIGNMENTS/ASS03/) |
 

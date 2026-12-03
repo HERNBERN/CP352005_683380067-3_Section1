@@ -24,6 +24,7 @@ CP352005_683380067-3/
 │   ├── ASS02/
 │   │   ├── CP352005_ASS02.pdf
 │   │   └── Week1_Sample1.pkt
+│   │   └── W01-ASS02 Sample Topology & Observations.pdf
 │   └── ASS03/
 │       └── .gitkeep
 ├── LABORATORY/

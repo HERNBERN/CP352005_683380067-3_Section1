@@ -20,6 +20,7 @@ CP352005_683380067-3/
 ├── ASSIGNMENTS/
 │   ├── ASS01/
 │   │   └── .gitkeep
+│   │   └── W01-ASS01 | Personal Essay.pdf
 │   ├── ASS02/
 │   │   ├── CP352005_ASS02.pdf
 │   │   └── Week1_Sample1.pkt
